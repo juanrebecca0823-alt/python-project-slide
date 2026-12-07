@@ -1,0 +1,23 @@
+{
+  "name": "earthquake-volcano-ai-presentation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "slidev slides.md --open",
+    "build": "slidev build slides.md --base /python-project-slide/",
+    "build-local": "slidev build slides.md",
+    "export": "slidev export slides.md",
+    "start": "python3 -m http.server 8081",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@slidev/cli": "latest",
+    "@slidev/theme-seriph": "latest",
+    "reveal.js": "^6.0.2",
+    "vue": "latest"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.2"
+  }
+}
