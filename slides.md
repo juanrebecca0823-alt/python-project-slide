@@ -15,6 +15,7 @@ mdc: true
   <h1>AI 在地震與火山的<br/>監測應用</h1>
   <h2>辨識、預警與防災的真實界線</h2>
   <div class="team">組員：阮紫瑄、杜沛璇、許洛禕</div>
+  <img class="cover-art" src="/earth-fault.svg" alt="" />
 </div>
 
 <!-- 報告主軸是先釐清 AI 能做什麼，再看實際模型、數據與限制。 -->
