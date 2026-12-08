@@ -7,6 +7,8 @@ transition: fade
 exportFilename: 地震與火山-AI監測
 lineNumbers: false
 mdc: true
+canvasWidth: 1280
+canvasHeight: 720
 ---
 
 <div class="cover-slide">
