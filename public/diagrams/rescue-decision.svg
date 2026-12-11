@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+  <rect width="1200" height="620" rx="28" fill="#FFFDF7"/>
+  <g font-family="Noto Sans TC, sans-serif">
+    <text x="60" y="65" font-size="40" fill="#1A1A1A" font-weight="700">救援資源有限：機率以外，還要看人數與專家判斷</text>
+    <g transform="translate(80 130)"><rect width="450" height="330" rx="24" fill="#EEF6FF" stroke="#2B6CB0" stroke-width="4"/><circle cx="225" cy="145" r="92" fill="#CFE7FF"/><text x="225" y="165" text-anchor="middle" font-size="72" fill="#2B6CB0" font-weight="700">100人</text><text x="225" y="250" text-anchor="middle" font-size="34" fill="#1A1A1A">A 區受困</text><text x="225" y="292" text-anchor="middle" font-size="24" fill="#6B6860">基地高風險、救援需求高</text></g>
+    <g transform="translate(670 130)"><rect width="450" height="330" rx="24" fill="#FFF1EA" stroke="#C85A32" stroke-width="4"/><circle cx="225" cy="145" r="92" fill="#FFD5C2"/><text x="225" y="165" text-anchor="middle" font-size="72" fill="#C85A32" font-weight="700">5人</text><text x="225" y="250" text-anchor="middle" font-size="34" fill="#1A1A1A">B 區受困</text><text x="225" y="292" text-anchor="middle" font-size="24" fill="#6B6860">AI 預測機率較高</text></g>
+    <g transform="translate(520 390)"><path d="M70 20 l28 -50 l28 50 z" fill="#333"/><rect x="82" y="-30" width="32" height="62" rx="8" fill="#333"/><path d="M98 32 l-70 70 M98 32 l70 70" stroke="#333" stroke-width="12"/><circle cx="98" cy="-55" r="20" fill="#D7A76B"/><text x="98" y="120" text-anchor="middle" font-size="24" fill="#1A1A1A">直升機救災</text></g>
+  </g>
+</svg>
