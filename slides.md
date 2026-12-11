@@ -300,23 +300,8 @@ css: unocss
 
 ---
 
-## 火山
-
-<div class="volcano-hero">
-  <img :src="$asset('/py_project_pic/火山原理圖.png')" alt="火山監測原理圖" />
-  <div class="volcano-smoke"></div>
-</div>
-
----
-
-## 火山原理
-
-<div class="volcano-principle">
+<div class="volcano-principle-full">
   <img :src="$asset('/py_project_pic/火山原理圖.png')" alt="火山原理圖" />
-  <div>
-    <p v-click>岩漿庫氣體與岩漿上升可推動地表隆起或裂縫活動。</p>
-    <p v-click>監測地震、次聲波、地表變形、氣體與衛星影像。</p>
-  </div>
   <button class="mindmap-link" @click="$slidev.nav.go(18)">回到火山心智圖</button>
 </div>
 
