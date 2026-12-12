@@ -14,7 +14,7 @@ css: unocss
 ---
 
 <div class="cover-bg-wrap">
-  <img class="cover-bg-img" :src="$asset('/photos/ai-cover.jpg')" alt="" />
+  <img class="cover-bg-img" :src="$asset('/photos/etna0.jpg')" alt="" />
   <div class="cover-bg-scrim"></div>
 </div>
 
@@ -26,7 +26,7 @@ css: unocss
   <div class="team">組員：阮紫瑄、杜沛璇、許洛禕</div>
 </div>
 
-<Credit>AI-generated photo (Nano Banana)</Credit>
+<Credit class="text-white/75">Mount Etna eruption photo</Credit>
 
 ---
 
@@ -70,10 +70,10 @@ css: unocss
     <h3>地震原理、預警、餘震預報與模型檢定</h3>
     <div class="chapter-index">PART 01</div>
   </div>
-  <Pic src="/photos/ai-part1-earthquake.jpg" motion="kenburns" class="h-104" />
+  <Pic src="/photos/part01.jpg" motion="kenburns" class="h-104" />
 </div>
 
-<Credit>AI-generated photo (Nano Banana)</Credit>
+<Credit>AI-generated image (gpt-image-2)</Credit>
 
 ---
 
@@ -90,14 +90,7 @@ css: unocss
     <p v-click>應力超過岩石強度時沿斷層破裂</p>
     <p v-click>P 波、S 波與表面波引起地表搖晃</p>
   </div>
-  <svg v-click class="architecture" viewBox="0 0 700 420">
-    <line x1="80" y1="210" x2="620" y2="210" stroke="#D6D2C4" stroke-width="18"/>
-    <path d="M280 130 L350 210 L420 130" fill="none" stroke="#C85A32" stroke-width="8"/>
-    <circle cx="350" cy="210" r="18" fill="#C85A32"/>
-    <text x="350" y="80" text-anchor="middle">應變能累積</text>
-    <text x="350" y="280" text-anchor="middle">斷層破裂</text>
-    <text x="350" y="330" text-anchor="middle">P／S／表面波</text>
-  </svg>
+  <FaultRupture top="應變能累積" mid="斷層破裂" bottom="P／S／表面波" />
 </div>
 
 ---
@@ -119,10 +112,10 @@ css: unocss
       <p v-click>事前估計何時、何地、多少規模或多少機率</p>
     </div>
   </div>
-  <Pic src="/photos/ai-warning-vs-prediction.jpg" motion="reveal" class="warning-pic" />
+  <Pic src="/photos/warning.jpg" motion="reveal" class="warning-pic" />
 </div>
 
-<Credit class="credit-left">AI-generated photo (Nano Banana)</Credit>
+<Credit class="credit-left">AI-generated image (gpt-image-2)</Credit>
 
 ---
 
@@ -146,6 +139,10 @@ $$d = \frac{v_p \cdot v_s}{v_p - v_s} \cdot t = k \cdot t$$
 <h3>預測是甚麼</h3>
 <p v-click>預測通常回答未來時間窗內、特定地區發生餘震或強震的機率。</p>
 </div>
+</div>
+
+<div class="seismogram-card">
+  <Seismogram />
 </div>
 
 ---
@@ -563,12 +560,12 @@ $$\lambda(t, x, y) = \mu + \sum_{t_i < t} \frac{K e^{\alpha(M_i - M_0)}}{(t - t_
 <div class="rescue-page-wrap">
   <div class="rescue-compare">
     <img class="rescue-diagram" :src="$asset('/diagrams/rescue-decision.svg')" alt="A、B 區救援決策插圖" />
-    <Pic src="/photos/ai-rescue-decision.jpg" motion="kenburns" class="h-96" />
+    <Pic src="/photos/dilemma.jpg" motion="kenburns" class="h-96" />
   </div>
   <div class="big-question"><b>問題放大：</b>救援資源有限時，AI 準確率是否足以決策？</div>
 </div>
 
-<Credit>AI-generated photo (Nano Banana)</Credit>
+<Credit>AI-generated image (gpt-image-2)</Credit>
 
 ---
 
