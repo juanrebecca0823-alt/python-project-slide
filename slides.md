@@ -26,7 +26,7 @@ css: unocss
   <div class="team">組員：阮紫瑄、杜沛璇、許洛禕</div>
 </div>
 
-<Credit>AI-generated illustration (Nano Banana)</Credit>
+<Credit>AI-generated photo (Nano Banana)</Credit>
 
 ---
 
@@ -60,14 +60,6 @@ css: unocss
 
 <div class="mindmap-page">
   <img :src="$asset('/py_project_pic/地震心智圖.png')" alt="地震心智圖" />
-  <button class="mindmap-link" @click="$slidev.nav.go(3)">地震心智圖</button>
-</div>
-
----
-
-<div class="mindmap-page volcano-mindmap">
-  <img :src="$asset('/py_project_pic/火山觀測方法心智圖 (5).png')" alt="火山心智圖" />
-  <button class="mindmap-link" @click="$slidev.nav.go(19)">火山心智圖</button>
 </div>
 
 ---
@@ -81,7 +73,11 @@ css: unocss
   <Pic src="/photos/ai-part1-earthquake.jpg" motion="kenburns" class="h-104" />
 </div>
 
-<Credit>AI-generated illustration (Nano Banana)</Credit>
+<Credit>AI-generated photo (Nano Banana)</Credit>
+
+---
+
+<MindmapFocus src="/py_project_pic/地震心智圖.png" :x="16.5" :y="28" :w="29" :h="14" :scale="1.85" accent="#C85A32" />
 
 ---
 
@@ -104,7 +100,9 @@ css: unocss
   </svg>
 </div>
 
-<button class="mindmap-link" @click="$slidev.nav.go(3)">回到地震心智圖</button>
+---
+
+<MindmapFocus src="/py_project_pic/地震心智圖.png" :x="71.5" :y="44.5" :w="24" :h="18" :scale="1.95" accent="#C85A32" />
 
 ---
 
@@ -124,30 +122,35 @@ css: unocss
   <Pic src="/photos/ai-warning-vs-prediction.jpg" motion="reveal" class="warning-pic" />
 </div>
 
-<Credit class="credit-left">AI-generated illustration (Nano Banana)</Credit>
-<button class="mindmap-link" @click="$slidev.nav.go(3)">回到地震心智圖</button>
+<Credit class="credit-left">AI-generated photo (Nano Banana)</Credit>
 
 ---
 
 ## 預警與預測的詳細差別
 
 <div class="warning-detail">
-  <div>
-    <h3>預警公式</h3>
-    <div class="formula">$\Delta t=t_S-t_P$</div>
-  </div>
-  <div>
-    <h3>台灣例子</h3>
-    <p v-click>P 波先抵達測站；S 波相隔越久，震央距離越遠。</p>
-    <p v-click>中央氣象署可利用測站資料、震源位置與區域地形估算即時震度。</p>
-  </div>
-  <div>
-    <h3>預測是甚麼</h3>
-    <p v-click>預測通常回答未來時間窗內、特定地區發生餘震或強震的機率。</p>
-  </div>
+<div>
+<h3>預警公式</h3>
+<div class="formula">
+
+$$d = \frac{v_p \cdot v_s}{v_p - v_s} \cdot t = k \cdot t$$
+
+</div>
+</div>
+<div>
+<h3>台灣例子</h3>
+<p v-click>P 波先抵達測站；S 波相隔越久，震央距離越遠。</p>
+<p v-click>中央氣象署可利用測站資料、震源位置與區域地形估算即時震度。</p>
+</div>
+<div>
+<h3>預測是甚麼</h3>
+<p v-click>預測通常回答未來時間窗內、特定地區發生餘震或強震的機率。</p>
+</div>
 </div>
 
-<button class="mindmap-link" @click="$slidev.nav.go(3)">回到地震心智圖</button>
+---
+
+<MindmapFocus src="/py_project_pic/地震心智圖.png" :x="76.5" :y="76" :w="44" :h="30" :scale="1.55" accent="#C85A32" />
 
 ---
 
@@ -163,31 +166,44 @@ css: unocss
   <Pic src="/photos/ai-probability-forecast.jpg" motion="kenburns" class="h-92" />
 </div>
 
-<Credit class="credit-left">AI-generated illustration (Nano Banana)</Credit>
-<button class="mindmap-link" @click="$slidev.nav.go(3)">回到地震心智圖</button>
+<Credit class="credit-left">AI-generated photo (Nano Banana)</Credit>
+
+---
+
+<MindmapFocus src="/py_project_pic/地震心智圖.png" :x="86" :y="10" :w="26" :h="12" :scale="2.0" accent="#C85A32" />
 
 ---
 
 ## 傳統模型公式
 
 <div class="formula-grid">
-  <div>
-    <h3>古登堡—里希特定律</h3>
-    <div class="formula">$\log_{10}N=a-bM$</div>
-  </div>
-  <div>
-    <h3>修正大森法則</h3>
-    <div class="formula">$n(t)=\frac{K}{(t+c)^p}$</div>
-  </div>
-  <div>
-    <h3>ETAS 時變強度</h3>
-    <div class="formula formula-small">$\lambda(t,x,y)=\mu+\sum_{t_i&lt;t}\frac{K e^{\alpha(M_i-M_0)}}{(t-t_i+c)^p\,[r_{ij}^2+d]^q}$</div>
-  </div>
+<div>
+<h3>古登堡—里希特定律</h3>
+<div class="formula">
+
+$$\log_{10}N = a - bM$$
+
+</div>
+</div>
+<div>
+<h3>修正大森法則</h3>
+<div class="formula">
+
+$$n(t) = \frac{K}{(t + c)^p}$$
+
+</div>
+</div>
+<div>
+<h3>ETAS 時變強度</h3>
+<div class="formula formula-small">
+
+$$\lambda(t, x, y) = \mu + \sum_{t_i < t} \frac{K e^{\alpha(M_i - M_0)}}{(t - t_i + c)^p [r_{ij}^2 + d]^q}$$
+
+</div>
+</div>
 </div>
 
 <img class="formula-omori" :src="$asset('/py_project_pic/image11.png')" alt="修正大森法則圖" />
-
-<button class="mindmap-link" @click="$slidev.nav.go(3)">回到地震心智圖</button>
 
 ---
 
@@ -202,7 +218,6 @@ css: unocss
   </div>
 </div>
 
-<button class="mindmap-link" @click="$slidev.nav.go(3)">回到地震心智圖</button>
 
 ---
 
@@ -217,7 +232,9 @@ css: unocss
   <img :src="$asset('/py_project_pic/ETAS資料筆數.png')" alt="ETAS 資料筆數" />
 </div>
 
-<button class="mindmap-link" @click="$slidev.nav.go(3)">回到地震心智圖</button>
+---
+
+<MindmapFocus src="/py_project_pic/地震心智圖.png" :x="86.5" :y="22.5" :w="27" :h="12" :scale="2.0" accent="#C85A32" />
 
 ---
 
@@ -233,7 +250,6 @@ css: unocss
   <div><b>階段 7/7</b><span>匯出 CSV、Excel 報表與比較圖</span></div>
 </Stagger>
 
-<button class="mindmap-link" @click="$slidev.nav.go(3)">回到地震心智圖</button>
 
 ---
 
@@ -243,7 +259,6 @@ css: unocss
   <img :src="$asset('/py_project_pic/CL-ETAS收斂曲線.png')" alt="CL-ETAS 收斂曲線" />
 </div>
 
-<button class="mindmap-link" @click="$slidev.nav.go(3)">回到地震心智圖</button>
 
 ---
 
@@ -251,7 +266,6 @@ css: unocss
 
 <div class="heatmap-page">
   <img :src="$asset('/py_project_pic/地震預測熱區圖.png')" alt="地震預測熱區圖" />
-  <button class="mindmap-link" @click="$slidev.nav.go(3)">回到地震心智圖</button>
 </div>
 
 ---
@@ -263,11 +277,10 @@ css: unocss
     <div v-click><b>第一點</b><span>多維度拆解模型盲點</span></div>
     <div v-click><b>第二點</b><span>pyCSEP 是由全球地震學界共同維護的<span v-mark.underline.orange>開源標準</span></span></div>
   </div>
-  <Pic src="/photos/ai-pycsep-validation.jpg" motion="kenburns" class="h-92" />
+  <Pic src="/photos/seismograph.jpg" motion="kenburns" class="h-92" />
 </div>
 
-<Credit class="credit-left">AI-generated illustration (Nano Banana)</Credit>
-<button class="mindmap-link" @click="$slidev.nav.go(3)">回到地震心智圖</button>
+<Credit class="credit-left">Photo: Seismograph drum</Credit>
 
 ---
 
@@ -281,7 +294,9 @@ css: unocss
   <span class="blue-marker">(0.2850, 0.7150)</span>
 </div>
 
-<button class="mindmap-link" @click="$slidev.nav.go(3)">回到地震心智圖</button>
+---
+
+<MindmapFocus src="/py_project_pic/地震心智圖.png" :x="16.5" :y="63" :w="19" :h="15" :scale="2.0" accent="#C85A32" />
 
 ---
 
@@ -300,13 +315,12 @@ css: unocss
   </div>
 </div>
 
-<button class="mindmap-link" @click="$slidev.nav.go(3)">回到地震心智圖</button>
 
 ---
 
 ## 報告目錄：火山篇
 
-<div class="toc-grid volcano-toc">
+<div class="volcano-toc-solo">
   <div class="toc-volcano">
     <h3>火山篇</h3>
     <ol>
@@ -317,17 +331,27 @@ css: unocss
       <li><b>五、心得</b></li>
     </ol>
   </div>
-  <div class="toc-earth">
-    <img :src="$asset('/py_project_pic/火山觀測方法心智圖 (5).png')" alt="火山觀測方法心智圖" />
-  </div>
 </div>
+
+---
+
+<div class="mindmap-page volcano-mindmap">
+  <img :src="$asset('/py_project_pic/火山觀測方法心智圖 (5).png')" alt="火山心智圖" />
+</div>
+
+---
+
+<MindmapFocus src="/py_project_pic/火山觀測方法心智圖 (5).png" :x="83.5" :y="46.5" :w="17" :h="14" :scale="2.0" accent="#2B6CB0" />
 
 ---
 
 <div class="volcano-principle-full">
   <img :src="$asset('/py_project_pic/火山原理圖.png')" alt="火山原理圖" />
-  <button class="mindmap-link" @click="$slidev.nav.go(4)">回到火山心智圖</button>
 </div>
+
+---
+
+<MindmapFocus src="/py_project_pic/火山觀測方法心智圖 (5).png" :x="21" :y="26" :w="33" :h="15" :scale="1.75" accent="#2B6CB0" />
 
 ---
 
@@ -346,11 +370,14 @@ css: unocss
       <p v-click>CNN 自動萃取特徵並分類七類訊號</p>
     </div>
   </div>
-  <Pic src="/photos/ai-volcano-monitoring.jpg" motion="kenburns" class="h-96" />
+  <Pic src="/photos/xiaoyoukeng.jpg" motion="kenburns" class="h-96" />
 </div>
 
-<Credit class="credit-left">AI-generated illustration (Nano Banana)</Credit>
-<button class="mindmap-link" @click="$slidev.nav.go(4)">回到火山心智圖</button>
+<Credit class="credit-left">Photo: Xiaoyoukeng fumaroles</Credit>
+
+---
+
+<MindmapFocus src="/py_project_pic/火山觀測方法心智圖 (5).png" :x="11.5" :y="48" :w="18" :h="12" :scale="2.1" accent="#2B6CB0" />
 
 ---
 
@@ -363,7 +390,6 @@ css: unocss
   <div><b>4</b><span>輸出七類訊號機率</span></div>
 </Stagger>
 
-<button class="mindmap-link" @click="$slidev.nav.go(4)">回到火山心智圖</button>
 
 ---
 
@@ -373,7 +399,6 @@ css: unocss
   <img :src="$asset('/diagrams/cnn-pipeline.svg')" alt="VOISS-Net CNN 流程圖" />
 </div>
 
-<button class="mindmap-link" @click="$slidev.nav.go(4)">回到火山心智圖</button>
 
 ---
 
@@ -391,7 +416,9 @@ css: unocss
   <img :src="$asset('/py_project_pic/VOISS-net混淆矩陣.png')" alt="時頻與分類示意" />
 </div>
 
-<button class="mindmap-link" @click="$slidev.nav.go(4)">回到火山心智圖</button>
+---
+
+<MindmapFocus src="/py_project_pic/火山觀測方法心智圖 (5).png" :x="11.5" :y="61.5" :w="18" :h="12" :scale="2.1" accent="#2B6CB0" />
 
 ---
 
@@ -403,7 +430,6 @@ css: unocss
   <p>紅圈標示 Explosion 的正確率約 75.41%</p>
 </div>
 
-<button class="mindmap-link" @click="$slidev.nav.go(4)">回到火山心智圖</button>
 
 ---
 
@@ -425,7 +451,6 @@ css: unocss
 </Stagger>
 
 <p class="slide-note">這一頁用來說明 VOISS-Net 要辨識的訊號類別。</p>
-<button class="mindmap-link" @click="$slidev.nav.go(4)">回到火山心智圖</button>
 
 ---
 
@@ -435,7 +460,6 @@ css: unocss
   <img :src="$asset('/py_project_pic/七類訊號.png')" alt="七類訊號照片" />
 </div>
 
-<button class="mindmap-link" @click="$slidev.nav.go(4)">回到火山心智圖</button>
 
 ---
 
@@ -450,7 +474,6 @@ css: unocss
   </div>
 </div>
 
-<button class="mindmap-link" @click="$slidev.nav.go(4)">回到火山心智圖</button>
 
 ---
 
@@ -465,7 +488,6 @@ css: unocss
   </div>
 </div>
 
-<button class="mindmap-link" @click="$slidev.nav.go(4)">回到火山心智圖</button>
 
 ---
 
@@ -475,7 +497,6 @@ css: unocss
   <img :src="$asset('/py_project_pic/七類訊號.png')" alt="七類訊號圖" />
 </div>
 
-<button class="mindmap-link" @click="$slidev.nav.go(4)">回到火山心智圖</button>
 
 ---
 
@@ -493,7 +514,9 @@ css: unocss
   </div>
 </div>
 
-<button class="mindmap-link" @click="$slidev.nav.go(4)">回到火山心智圖</button>
+---
+
+<MindmapFocus src="/py_project_pic/火山觀測方法心智圖 (5).png" :x="80.5" :y="19" :w="21" :h="14" :scale="1.95" accent="#2B6CB0" />
 
 ---
 
@@ -513,7 +536,9 @@ css: unocss
   </div>
 </div>
 
-<button class="mindmap-link" @click="$slidev.nav.go(4)">回到火山心智圖</button>
+---
+
+<MindmapFocus src="/py_project_pic/火山觀測方法心智圖 (5).png" :x="81" :y="76" :w="20" :h="15" :scale="1.95" accent="#2B6CB0" />
 
 ---
 
@@ -529,7 +554,7 @@ css: unocss
   <Pic src="/photos/ai-insight-reflection.jpg" motion="kenburns" class="h-96" />
 </div>
 
-<Credit>AI-generated illustration (Nano Banana)</Credit>
+<Credit>AI-generated photo (Nano Banana)</Credit>
 
 ---
 
@@ -543,7 +568,7 @@ css: unocss
   <div class="big-question"><b>問題放大：</b>救援資源有限時，AI 準確率是否足以決策？</div>
 </div>
 
-<Credit>AI-generated illustration (Nano Banana)</Credit>
+<Credit>AI-generated photo (Nano Banana)</Credit>
 
 ---
 

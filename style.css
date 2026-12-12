@@ -82,7 +82,7 @@
 .warning-editorial .warning-card,.warning-editorial .prediction-card{min-height:118px!important;padding:16px 24px!important}
 .warning-editorial .warning-card p,.warning-editorial .prediction-card p{margin-bottom:0!important;font-size:20px!important}
 .warning-pic{height:320px!important;width:570px!important;margin:0 auto!important;background:#FAF9F6}
-.warning-pic img{object-fit:contain!important;background:#FAF9F6}
+.warning-pic img{object-fit:cover!important}
 
 .two-col-media{display:grid;grid-template-columns:1.1fr 0.9fr;gap:32px;align-items:center;margin-top:16px}
 .two-col-media .probability-case{width:100%!important;margin:0!important;text-align:left!important}
@@ -110,3 +110,9 @@
 
 .references-wrap{position:relative;padding-right:124px}
 .qr-badge{position:absolute;right:6px;bottom:6px;display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px;border-radius:14px;background:#fff;border:1px solid rgba(107,104,96,.14);box-shadow:0 12px 28px rgba(43,43,43,.08)}
+.volcano-toc-solo{max-width:680px;margin:28px auto 0}
+.volcano-toc-solo .toc-volcano{padding:28px 36px;border-radius:20px;border:1px solid rgba(43,108,176,.16);border-left:8px solid #2B6CB0;background:rgba(255,255,255,.82);box-shadow:0 16px 38px rgba(43,108,176,.06)}
+.volcano-toc-solo h3{font-size:34px!important;font-weight:900!important;margin-top:0!important;color:#2B6CB0}
+.volcano-toc-solo ol{padding-left:28px;margin-top:14px}
+.volcano-toc-solo li{padding:8px 0;border-bottom:1px solid rgba(107,104,96,.1);font-size:26px!important;font-weight:600!important}
+.volcano-toc-solo li:last-child{border-bottom:0}
