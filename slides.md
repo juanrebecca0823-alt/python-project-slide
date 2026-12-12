@@ -245,7 +245,10 @@ $$\lambda(t, x, y) = \mu + \sum_{t_i < t} \frac{K e^{\alpha(M_i - M_0)}}{(t - t_
   <div><b>階段 5/7</b><span>開始 4 通道 CL-ETAS PyTorch 訓練</span></div>
   <div><b>階段 6/7</b><span>開始雙模型 pyCSEP N/S/M 評估</span></div>
   <div><b>階段 7/7</b><span>匯出 CSV、Excel 報表與比較圖</span></div>
+  <Pic src="/photos/921a.jpg" motion="kenburns" class="h-full w-full min-h-[195px]" />
 </Stagger>
+
+<Credit>921 Earthquake Museum of Taiwan</Credit>
 
 
 ---
@@ -312,12 +315,14 @@ $$\lambda(t, x, y) = \mu + \sum_{t_i < t} \frac{K e^{\alpha(M_i - M_0)}}{(t - t_
   </div>
 </div>
 
+<Pic src="/photos/921a.jpg" motion="kenburns" class="pros-cons-pic" />
+<Credit class="credit-left">921 Earthquake Museum of Taiwan</Credit>
 
 ---
 
 ## 報告目錄：火山篇
 
-<div class="volcano-toc-solo">
+<div class="volcano-toc-grid">
   <div class="toc-volcano">
     <h3>火山篇</h3>
     <ol>
@@ -328,7 +333,10 @@ $$\lambda(t, x, y) = \mu + \sum_{t_i < t} \frac{K e^{\alpha(M_i - M_0)}}{(t - t_
       <li><b>五、心得</b></li>
     </ol>
   </div>
+  <Pic src="/photos/pavlof.jpg" motion="kenburns" class="h-104" />
 </div>
+
+<Credit>Pavlof Volcano eruption plume</Credit>
 
 ---
 
@@ -386,6 +394,8 @@ $$\lambda(t, x, y) = \mu + \sum_{t_i < t} \frac{K e^{\alpha(M_i - M_0)}}{(t - t_
   <div><b>3</b><span>輸入 3 層 CNN</span></div>
   <div><b>4</b><span>輸出七類訊號機率</span></div>
 </Stagger>
+
+<SignalFlowAnim class="mt-6" />
 
 
 ---
@@ -453,7 +463,7 @@ $$\lambda(t, x, y) = \mu + \sum_{t_i < t} \frac{K e^{\alpha(M_i - M_0)}}{(t - t_
 
 ## 七類訊號照片
 
-<div class="image-full volcano-image">
+<div class="image-xl volcano-image">
   <img :src="$asset('/py_project_pic/七類訊號.png')" alt="七類訊號照片" />
 </div>
 
@@ -490,7 +500,7 @@ $$\lambda(t, x, y) = \mu + \sum_{t_i < t} \frac{K e^{\alpha(M_i - M_0)}}{(t - t_
 
 ## 七類訊號圖
 
-<div class="image-full volcano-image">
+<div class="image-xl volcano-image">
   <img :src="$asset('/py_project_pic/七類訊號.png')" alt="七類訊號圖" />
 </div>
 
@@ -510,6 +520,8 @@ $$\lambda(t, x, y) = \mu + \sum_{t_i < t} \frac{K e^{\alpha(M_i - M_0)}}{(t - t_
     <p v-click>結合次聲波（Infrasound）模型做交叉比對。</p>
   </div>
 </div>
+
+<CrossCheckAnim class="mt-6" />
 
 ---
 
@@ -532,6 +544,9 @@ $$\lambda(t, x, y) = \mu + \sum_{t_i < t} \frac{K e^{\alpha(M_i - M_0)}}{(t - t_
     <p v-click>誤判：正常活動被誤判成需要警戒的訊號。</p>
   </div>
 </div>
+
+<Pic src="/photos/xiaoyoukeng.jpg" motion="kenburns" class="pros-cons-pic" />
+<Credit class="credit-left">Photo: Xiaoyoukeng fumaroles</Credit>
 
 ---
 
