@@ -1,10 +1,10 @@
 ---
 theme: seriph
 fonts:
-  sans: 'Noto Sans,Noto Serif TC'
-  serif: 'Noto Serif TC,Noto Serif TC'
+  sans: 'Noto Sans,Noto Sans TC'
+  serif: 'Noto Serif,Noto Serif TC'
   mono: Fira Code
-transition: fade
+transition: slide-left
 exportFilename: 地震與火山-AI監測
 lineNumbers: false
 mdc: true
@@ -13,14 +13,20 @@ canvasHeight: 720
 css: unocss
 ---
 
+<div class="cover-bg-wrap">
+  <img class="cover-bg-img" :src="$asset('/photos/ai-cover.jpg')" alt="" />
+  <div class="cover-bg-scrim"></div>
+</div>
+
 <div class="cover-slide">
   <div class="accent-line"></div>
   <div class="eyebrow">AI × EARTH SCIENCE</div>
   <h1>AI 在地震與火山的<br/>監測應用</h1>
-  <h2>辨識、預警與防災的真實界線</h2>
+  <h2><TypeIn>辨識、預警與防災的真實界線</TypeIn></h2>
   <div class="team">組員：阮紫瑄、杜沛璇、許洛禕</div>
-  <img class="cover-art" :src="$asset('/earth-fault.svg')" alt="" />
 </div>
+
+<Credit>AI-generated illustration (Nano Banana)</Credit>
 
 ---
 
@@ -61,15 +67,21 @@ css: unocss
 
 <div class="mindmap-page volcano-mindmap">
   <img :src="$asset('/py_project_pic/火山觀測方法心智圖 (5).png')" alt="火山心智圖" />
-  <button class="mindmap-link" @click="$slidev.nav.go(18)">火山心智圖</button>
+  <button class="mindmap-link" @click="$slidev.nav.go(19)">火山心智圖</button>
 </div>
 
 ---
 
-## 地震
-### 地震原理、預警、餘震預報與模型檢定
+<div class="chapter-hero-grid">
+  <div>
+    <h2>地震</h2>
+    <h3>地震原理、預警、餘震預報與模型檢定</h3>
+    <div class="chapter-index">PART 01</div>
+  </div>
+  <Pic src="/photos/ai-part1-earthquake.jpg" motion="kenburns" class="h-104" />
+</div>
 
-<div class="chapter-index">PART 01</div>
+<Credit>AI-generated illustration (Nano Banana)</Credit>
 
 ---
 
@@ -98,17 +110,21 @@ css: unocss
 
 ## 預警 v.s. 預測
 
-<div class="warning-grid">
-  <div class="warning-card">
-    <div class="kpi">預警</div>
-    <p v-click>地震發生後，利用初期 P 波推估震度與到時差</p>
+<div class="warning-editorial">
+  <div class="warning-grid">
+    <div class="warning-card">
+      <div class="kpi">預警</div>
+      <p v-click>地震發生後，利用初期 P 波推估震度與到時差</p>
+    </div>
+    <div class="prediction-card">
+      <div class="kpi">預測</div>
+      <p v-click>事前估計何時、何地、多少規模或多少機率</p>
+    </div>
   </div>
-  <div class="prediction-card">
-    <div class="kpi">預測</div>
-    <p v-click>事前估計何時、何地、多少規模或多少機率</p>
-  </div>
+  <Pic src="/photos/ai-warning-vs-prediction.jpg" motion="reveal" class="warning-pic" />
 </div>
 
+<Credit class="credit-left">AI-generated illustration (Nano Banana)</Credit>
 <button class="mindmap-link" @click="$slidev.nav.go(3)">回到地震心智圖</button>
 
 ---
@@ -137,13 +153,17 @@ css: unocss
 
 ## 甚麼是機率性預測？
 
-<div class="probability-case">
-  <div class="probability-badge">概率性預報</div>
-  <p v-click>在美國本土發生規模 5.0 以上地震後，美國地質調查局（USGS）會透過自動化的作業系統（結合 ETAS 與其他模型）發布官方餘震預報，直接告訴民眾：</p>
-  <div class="probability-line" v-click><b>未來 1 天、1 週、1 個月內</b><br/>發生規模 5 以上餘震的機率是幾％？</div>
-  <p v-click>讓救災單位與民眾評估風險。</p>
+<div class="two-col-media">
+  <div class="probability-case">
+    <div class="probability-badge">概率性預報</div>
+    <p v-click>在美國本土發生規模 5.0 以上地震後，美國地質調查局（USGS）會透過自動化的作業系統（結合 ETAS 與其他模型）發布官方餘震預報，直接告訴民眾：</p>
+    <div class="probability-line" v-click><b><span v-mark="{ type: 'highlight', color: '#facc1559', multiline: true }">未來 1 天、1 週、1 個月內</span></b><br/>發生規模 5 以上餘震的機率是幾％？</div>
+    <p v-click>讓救災單位與民眾評估風險。</p>
+  </div>
+  <Pic src="/photos/ai-probability-forecast.jpg" motion="kenburns" class="h-92" />
 </div>
 
+<Credit class="credit-left">AI-generated illustration (Nano Banana)</Credit>
 <button class="mindmap-link" @click="$slidev.nav.go(3)">回到地震心智圖</button>
 
 ---
@@ -177,8 +197,8 @@ css: unocss
   <img :src="$asset('/py_project_pic/ETAS 時間的照片.png')" alt="ETAS 時間照片" />
   <div>
     <div class="kpi">地點：台灣</div>
-    <p><b>總筆數：</b>880 筆</p>
-    <p><b>訓練：</b>815 筆</p>
+    <p><b>總筆數：</b><CountUp>880</CountUp> 筆</p>
+    <p><b>訓練：</b><CountUp>815</CountUp> 筆</p>
   </div>
 </div>
 
@@ -203,15 +223,15 @@ css: unocss
 
 ## CL-ETAS AI 操作步驟
 
-<div class="ai-steps">
-  <div v-click><b>階段 1/7</b><span>開始抓取 USGS 地震資料</span></div>
-  <div v-click><b>階段 2/7</b><span>開始傳統 ETAS 擬合</span></div>
-  <div v-click><b>階段 3/7</b><span>開始傳統 ETAS 200 組模擬</span></div>
-  <div v-click><b>階段 4/7</b><span>建立 0.2 度每週網格、斷層鄰近度與向量化 ETAS 基準特徵<br/>地質雲活動斷層筆數：135</span></div>
-  <div v-click><b>階段 5/7</b><span>開始 4 通道 CL-ETAS PyTorch 訓練</span></div>
-  <div v-click><b>階段 6/7</b><span>開始雙模型 pyCSEP N/S/M 評估</span></div>
-  <div v-click><b>階段 7/7</b><span>匯出 CSV、Excel 報表與比較圖</span></div>
-</div>
+<Stagger class="ai-steps">
+  <div><b>階段 1/7</b><span>開始抓取 USGS 地震資料</span></div>
+  <div><b>階段 2/7</b><span>開始傳統 ETAS 擬合</span></div>
+  <div><b>階段 3/7</b><span>開始傳統 ETAS 200 組模擬</span></div>
+  <div><b>階段 4/7</b><span>建立 0.2 度每週網格、斷層鄰近度與向量化 ETAS 基準特徵<br/>地質雲活動斷層筆數：135</span></div>
+  <div><b>階段 5/7</b><span>開始 4 通道 CL-ETAS PyTorch 訓練</span></div>
+  <div><b>階段 6/7</b><span>開始雙模型 pyCSEP N/S/M 評估</span></div>
+  <div><b>階段 7/7</b><span>匯出 CSV、Excel 報表與比較圖</span></div>
+</Stagger>
 
 <button class="mindmap-link" @click="$slidev.nav.go(3)">回到地震心智圖</button>
 
@@ -238,11 +258,15 @@ css: unocss
 
 ## 為何使用 pyCSEP 當作模型檢測？
 
-<div class="why-csep">
-  <div v-click><b>第一點</b><span>多維度拆解模型盲點</span></div>
-  <div v-click><b>第二點</b><span>pyCSEP 是由全球地震學界共同維護的開源標準</span></div>
+<div class="two-col-media">
+  <div class="why-csep-stack">
+    <div v-click><b>第一點</b><span>多維度拆解模型盲點</span></div>
+    <div v-click><b>第二點</b><span>pyCSEP 是由全球地震學界共同維護的<span v-mark.underline.orange>開源標準</span></span></div>
+  </div>
+  <Pic src="/photos/ai-pycsep-validation.jpg" motion="kenburns" class="h-92" />
 </div>
 
+<Credit class="credit-left">AI-generated illustration (Nano Banana)</Credit>
 <button class="mindmap-link" @click="$slidev.nav.go(3)">回到地震心智圖</button>
 
 ---
@@ -302,40 +326,44 @@ css: unocss
 
 <div class="volcano-principle-full">
   <img :src="$asset('/py_project_pic/火山原理圖.png')" alt="火山原理圖" />
-  <button class="mindmap-link" @click="$slidev.nav.go(18)">回到火山心智圖</button>
+  <button class="mindmap-link" @click="$slidev.nav.go(4)">回到火山心智圖</button>
 </div>
 
 ---
 
 ## 傳統模型 v.s. 深度學習模型
 
-<div class="two-col volcano-two">
-  <div>
-    <h3>傳統觀測</h3>
-    <p v-click>地震、GPS、衛星、氣體與次聲波多感測器整合</p>
-    <p v-click>專家判讀、振幅門檻與現場經驗</p>
+<div class="volcano-editorial">
+  <div class="volcano-editorial-cards volcano-two">
+    <div>
+      <h3>傳統觀測</h3>
+      <p v-click>地震、GPS、衛星、氣體與次聲波多感測器整合</p>
+      <p v-click>專家判讀、振幅門檻與現場經驗</p>
+    </div>
+    <div class="contrast-block">
+      <h3>深度學習：VOISS-Net</h3>
+      <p v-click>主要輸入地震波形與時頻圖</p>
+      <p v-click>CNN 自動萃取特徵並分類七類訊號</p>
+    </div>
   </div>
-  <div class="contrast-block">
-    <h3>深度學習：VOISS-Net</h3>
-    <p v-click>主要輸入地震波形與時頻圖</p>
-    <p v-click>CNN 自動萃取特徵並分類七類訊號</p>
-  </div>
+  <Pic src="/photos/ai-volcano-monitoring.jpg" motion="kenburns" class="h-96" />
 </div>
 
-<button class="mindmap-link" @click="$slidev.nav.go(18)">回到火山心智圖</button>
+<Credit class="credit-left">AI-generated illustration (Nano Banana)</Credit>
+<button class="mindmap-link" @click="$slidev.nav.go(4)">回到火山心智圖</button>
 
 ---
 
 ## VOISS-Net CNN 操作步驟
 
-<div class="cnn-steps">
-  <div v-click><b>1</b><span>切取 2 分鐘地震波形</span></div>
-  <div v-click><b>2</b><span>轉成時頻圖</span></div>
-  <div v-click><b>3</b><span>輸入 3 層 CNN</span></div>
-  <div v-click><b>4</b><span>輸出七類訊號機率</span></div>
-</div>
+<Stagger class="cnn-steps volcano-pipeline">
+  <div><b>1</b><span>切取 2 分鐘地震波形</span></div>
+  <div><b>2</b><span>轉成時頻圖</span></div>
+  <div><b>3</b><span>輸入 3 層 CNN</span></div>
+  <div><b>4</b><span>輸出七類訊號機率</span></div>
+</Stagger>
 
-<button class="mindmap-link" @click="$slidev.nav.go(18)">回到火山心智圖</button>
+<button class="mindmap-link" @click="$slidev.nav.go(4)">回到火山心智圖</button>
 
 ---
 
@@ -345,7 +373,7 @@ css: unocss
   <img :src="$asset('/diagrams/cnn-pipeline.svg')" alt="VOISS-Net CNN 流程圖" />
 </div>
 
-<button class="mindmap-link" @click="$slidev.nav.go(18)">回到火山心智圖</button>
+<button class="mindmap-link" @click="$slidev.nav.go(4)">回到火山心智圖</button>
 
 ---
 
@@ -363,25 +391,25 @@ css: unocss
   <img :src="$asset('/py_project_pic/VOISS-net混淆矩陣.png')" alt="時頻與分類示意" />
 </div>
 
-<button class="mindmap-link" @click="$slidev.nav.go(18)">回到火山心智圖</button>
+<button class="mindmap-link" @click="$slidev.nav.go(4)">回到火山心智圖</button>
 
 ---
 
 ## VOISS-Net 混淆矩陣
 
-<div class="confusion-page">
+<div class="confusion-page volcano-image">
   <img :src="$asset('/py_project_pic/VOISS-net混淆矩陣.png')" alt="VOISS-Net 混淆矩陣" />
-  <div class="red-circle">75.41%</div>
+  <div class="red-circle"><CountUp>75.41%</CountUp></div>
   <p>紅圈標示 Explosion 的正確率約 75.41%</p>
 </div>
 
-<button class="mindmap-link" @click="$slidev.nav.go(18)">回到火山心智圖</button>
+<button class="mindmap-link" @click="$slidev.nav.go(4)">回到火山心智圖</button>
 
 ---
 
 ## 七類火山與地震訊號
 
-<div class="signal-table">
+<Stagger class="signal-table">
   <table>
     <thead><tr><th>英文名稱</th><th>中文名稱</th></tr></thead>
     <tbody>
@@ -394,10 +422,10 @@ css: unocss
       <tr><td>Monochromatic Tremor</td><td>單頻震顫</td></tr>
     </tbody>
   </table>
-</div>
+</Stagger>
 
 <p class="slide-note">這一頁用來說明 VOISS-Net 要辨識的訊號類別。</p>
-<button class="mindmap-link" @click="$slidev.nav.go(18)">回到火山心智圖</button>
+<button class="mindmap-link" @click="$slidev.nav.go(4)">回到火山心智圖</button>
 
 ---
 
@@ -407,7 +435,7 @@ css: unocss
   <img :src="$asset('/py_project_pic/七類訊號.png')" alt="七類訊號照片" />
 </div>
 
-<button class="mindmap-link" @click="$slidev.nav.go(18)">回到火山心智圖</button>
+<button class="mindmap-link" @click="$slidev.nav.go(4)">回到火山心智圖</button>
 
 ---
 
@@ -422,7 +450,7 @@ css: unocss
   </div>
 </div>
 
-<button class="mindmap-link" @click="$slidev.nav.go(18)">回到火山心智圖</button>
+<button class="mindmap-link" @click="$slidev.nav.go(4)">回到火山心智圖</button>
 
 ---
 
@@ -437,7 +465,7 @@ css: unocss
   </div>
 </div>
 
-<button class="mindmap-link" @click="$slidev.nav.go(18)">回到火山心智圖</button>
+<button class="mindmap-link" @click="$slidev.nav.go(4)">回到火山心智圖</button>
 
 ---
 
@@ -447,7 +475,7 @@ css: unocss
   <img :src="$asset('/py_project_pic/七類訊號.png')" alt="七類訊號圖" />
 </div>
 
-<button class="mindmap-link" @click="$slidev.nav.go(18)">回到火山心智圖</button>
+<button class="mindmap-link" @click="$slidev.nav.go(4)">回到火山心智圖</button>
 
 ---
 
@@ -460,12 +488,12 @@ css: unocss
   </div>
   <div class="contrast-block">
     <h3>改良方向</h3>
-    <p v-click>把 Explosion、Broadband Tremor（寬頻震顫）與 Long Period（長週期）的機率加總起來看，只要總和高就提前警戒。</p>
+    <p v-click>把 Explosion、Broadband Tremor（寬頻震顫）與 Long Period（長週期）的機率加總起來看，<span v-mark="{ type: 'highlight', color: '#facc1559', multiline: true }">只要總和高就提前警戒</span>。</p>
     <p v-click>結合次聲波（Infrasound）模型做交叉比對。</p>
   </div>
 </div>
 
-<button class="mindmap-link" @click="$slidev.nav.go(18)">回到火山心智圖</button>
+<button class="mindmap-link" @click="$slidev.nav.go(4)">回到火山心智圖</button>
 
 ---
 
@@ -485,45 +513,60 @@ css: unocss
   </div>
 </div>
 
-<button class="mindmap-link" @click="$slidev.nav.go(18)">回到火山心智圖</button>
+<button class="mindmap-link" @click="$slidev.nav.go(4)">回到火山心智圖</button>
 
 ---
 
 ## 心得
 
-<div class="insight-long">
-  <p>做這份報告前，我們以為 AI 一定比傳統方法準，偵測到異常就能預測噴發。</p>
-  <p>實測後才明白，AI 的可靠度取決於資料與驗證。</p>
-  <p>在 921 餘震回測中，因逾 99% 網格無地震，模型一度全估為零；即便改用 ETAS 搭配 AI 結合斷層資料修正，仍比傳統模型更低估餘震數，顯示面對罕見強震仍須靠回測檢視得失。</p>
-  <p>而在 VOISS-Net 研究裡，AI 雖能從時頻圖辨識火山訊號，但異常並不等於噴發。因此，AI 在防災上最實際的價值是提早揪出異常；是否提高警戒，仍須由專家綜合地震、地表變形與氣體等觀測資料判斷。</p>
+<div class="insight-grid">
+  <div class="insight-long">
+    <p>做這份報告前，我們以為 AI 一定比傳統方法準，偵測到異常就能預測噴發。</p>
+    <p>實測後才明白，AI 的可靠度取決於資料與驗證。</p>
+    <p>在 921 餘震回測中，因逾 99% 網格無地震，模型一度全估為零；即便改用 ETAS 搭配 AI 結合斷層資料修正，仍比傳統模型更低估餘震數，顯示面對罕見強震仍須靠回測檢視得失。</p>
+    <p>而在 VOISS-Net 研究裡，AI 雖能從時頻圖辨識火山訊號，但異常並不等於噴發。因此，<span v-mark="{ type: 'highlight', color: '#facc1559', multiline: true }">AI 在防災上最實際的價值是提早揪出異常</span>；是否提高警戒，仍須由專家綜合地震、地表變形與氣體等觀測資料判斷。</p>
+  </div>
+  <Pic src="/photos/ai-insight-reflection.jpg" motion="kenburns" class="h-96" />
 </div>
+
+<Credit>AI-generated illustration (Nano Banana)</Credit>
 
 ---
 
 ## 觀眾互動問題
 
-<div class="rescue-page">
-  <img :src="$asset('/diagrams/rescue-decision.svg')" alt="A、B 區救援決策插圖" />
+<div class="rescue-page-wrap">
+  <div class="rescue-compare">
+    <img class="rescue-diagram" :src="$asset('/diagrams/rescue-decision.svg')" alt="A、B 區救援決策插圖" />
+    <Pic src="/photos/ai-rescue-decision.jpg" motion="kenburns" class="h-96" />
+  </div>
   <div class="big-question"><b>問題放大：</b>救援資源有限時，AI 準確率是否足以決策？</div>
 </div>
+
+<Credit>AI-generated illustration (Nano Banana)</Credit>
 
 ---
 
 ## 參考文獻與資料來源
 
-<div class="references final-references">
-  <p><b>七類訊號照片：</b>https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2024JB029194</p>
-  <p><b>scikit-learn：</b>https://scikit-learn.org/stable/modules/model_evaluation.html</p>
-  <p><b>ObsPy：</b>https://docs.obspy.org/waveform_collection</p>
-  <p><b>UAF GeoTools：</b>https://github.com/uafgeotools/waveform_collection</p>
-  <p><b>公開地震資料庫 EarthScope Consortium：</b>EarthScope, formerly IRIS</p>
-  <p><b>ETAS 模型：</b>https://github.com/</p>
-  <p><b>台灣地震數據：</b>https://geologycloud.tw/api/v1/zh-tw/ActiveFault</p>
-  <p><b>VOISS-Net：</b>https://github.com/avoalaska/voiss-net</p>
-  <p><b>VOISS-Net 論文：</b>https://avo.alaska.edu/pdfs/cit16027.pdf</p>
-  <p><b>火山原理：</b>https://tvo.ncree.niar.org.tw/knowledge/previous/volcanicbelt</p>
-  <p><b>次聲波原理：</b>https://tvo.ncree.niar.org.tw/decrypt/watch/infrasonic</p>
-  <p><b>國外 AI 案例與研究流程圖：</b>https://link.springer.com/article/10.1007/s00445-022-01608-x/figures/1</p>
-  <p><b>Sierra Negra 變形圖與曲線：</b>https://link.springer.com/article/10.1007/s00445-022-01608-x/figures/5</p>
-  <p><b>Comet 火山變形平台：</b>https://comet.nerc.ac.uk/comet-volcano-portal</p>
+<div class="references-wrap">
+  <div class="references final-references">
+    <p><b>七類訊號照片：</b>https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2024JB029194</p>
+    <p><b>scikit-learn：</b>https://scikit-learn.org/stable/modules/model_evaluation.html</p>
+    <p><b>ObsPy：</b>https://docs.obspy.org/waveform_collection</p>
+    <p><b>UAF GeoTools：</b>https://github.com/uafgeotools/waveform_collection</p>
+    <p><b>公開地震資料庫 EarthScope Consortium：</b>EarthScope, formerly IRIS</p>
+    <p><b>ETAS 模型：</b>https://github.com/</p>
+    <p><b>台灣地震數據：</b>https://geologycloud.tw/api/v1/zh-tw/ActiveFault</p>
+    <p><b>VOISS-Net：</b>https://github.com/avoalaska/voiss-net</p>
+    <p><b>VOISS-Net 論文：</b>https://avo.alaska.edu/pdfs/cit16027.pdf</p>
+    <p><b>火山原理：</b>https://tvo.ncree.niar.org.tw/knowledge/previous/volcanicbelt</p>
+    <p><b>次聲波原理：</b>https://tvo.ncree.niar.org.tw/decrypt/watch/infrasonic</p>
+    <p><b>國外 AI 案例與研究流程圖：</b>https://link.springer.com/article/10.1007/s00445-022-01608-x/figures/1</p>
+    <p><b>Sierra Negra 變形圖與曲線：</b>https://link.springer.com/article/10.1007/s00445-022-01608-x/figures/5</p>
+    <p><b>Comet 火山變形平台：</b>https://comet.nerc.ac.uk/comet-volcano-portal</p>
+  </div>
+  <div class="qr-badge">
+    <img :src="$asset('/qr.svg')" class="w-24 rounded" alt="QR Code" />
+  </div>
 </div>
