@@ -570,17 +570,14 @@ $$\lambda(t, x, y) = \mu + \sum_{t_i < t} \frac{K e^{\alpha(M_i - M_0)}}{(t - t_
 
 ## 心得
 
-<div class="insight-grid">
+<div class="insight-grid insight-solo">
   <div class="insight-long">
     <p>做這份報告前，我們以為 AI 一定比傳統方法準，偵測到異常就能預測噴發。</p>
     <p>實測後才明白，AI 的可靠度取決於資料與驗證。</p>
     <p>在 921 餘震回測中，因逾 99% 網格無地震，模型一度全估為零；即便改用 ETAS 搭配 AI 結合斷層資料修正，仍比傳統模型更低估餘震數，顯示面對罕見強震仍須靠回測檢視得失。</p>
     <p>而在 VOISS-Net 研究裡，AI 雖能從時頻圖辨識火山訊號，但異常並不等於噴發。因此，<span v-mark="{ type: 'highlight', color: '#facc1559', multiline: true }">AI 在防災上最實際的價值是提早揪出異常</span>；是否提高警戒，仍須由專家綜合地震、地表變形與氣體等觀測資料判斷。</p>
   </div>
-  <Pic src="/photos/ai-insight-reflection.jpg" motion="kenburns" class="h-96" />
 </div>
-
-<Credit>AI-generated photo (Nano Banana)</Credit>
 
 ---
 
@@ -589,12 +586,12 @@ $$\lambda(t, x, y) = \mu + \sum_{t_i < t} \frac{K e^{\alpha(M_i - M_0)}}{(t - t_
 <div class="rescue-page-wrap">
   <div class="rescue-compare">
     <img class="rescue-diagram" :src="$asset('/diagrams/rescue-decision.svg')" alt="A、B 區救援決策插圖" />
-    <Pic src="/photos/dilemma.jpg" motion="kenburns" class="h-96" />
+    <Pic src="/photos/rescue-hualien.jpg" motion="kenburns" class="h-96" />
   </div>
   <div class="big-question"><b>問題放大：</b>救援資源有限時，AI 準確率是否足以決策？</div>
 </div>
 
-<Credit>AI-generated image (gpt-image-2)</Credit>
+<Credit>2024 Hualien earthquake rescue · Photo: Office of the President (Shufu Liu), CC BY 2.0, via Wikimedia Commons</Credit>
 
 ---
 
