@@ -326,8 +326,7 @@ $$\lambda(t, x, y) = \mu + \sum_{t_i < t} \frac{K e^{\alpha(M_i - M_0)}}{(t - t_
   </div>
 </div>
 
-<Pic src="/photos/921a.jpg" motion="kenburns" class="pros-cons-pic" />
-<Credit class="credit-left">921 Earthquake Museum of Taiwan</Credit>
+<img class="pros-cons-illus" :src="$asset('/diagrams/pros-cons-balance.svg')" alt="天平插圖：傳統模型與深度學習的優缺點比較" />
 
 ---
 

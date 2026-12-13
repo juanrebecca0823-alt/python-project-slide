@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 230" font-family="Noto Sans TC, PingFang TC, sans-serif">
+  <style>
+    .beam{transform-origin:580px 62px;animation:tilt 4s ease-in-out infinite alternate}
+    .panL{animation:panL 4s ease-in-out infinite alternate}
+    .panR{animation:panR 4s ease-in-out infinite alternate}
+    @keyframes tilt{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+    @keyframes panL{from{transform:translateY(13px)}to{transform:translateY(-13px)}}
+    @keyframes panR{from{transform:translateY(-13px)}to{transform:translateY(13px)}}
+    .lbl{font-size:17px;fill:#4A4740;font-weight:500}
+    .ttl{font-size:19px;font-weight:700}
+  </style>
+
+  <!-- stand -->
+  <path d="M580 62 L580 200" stroke="#6B6860" stroke-width="6" stroke-linecap="round"/>
+  <path d="M530 212 Q580 192 630 212 Z" fill="#6B6860"/>
+  <circle cx="580" cy="56" r="9" fill="#C85A32"/>
+
+  <!-- beam -->
+  <g class="beam">
+    <rect x="300" y="58" width="560" height="8" rx="4" fill="#6B6860"/>
+  </g>
+
+  <!-- LEFT pan: traditional model -->
+  <g class="panL">
+    <path d="M330 62 L280 140 M330 62 L380 140" stroke="#9A968C" stroke-width="2"/>
+    <path d="M262 140 L398 140 Q392 160 330 162 Q268 160 262 140 Z" fill="#C85A32" opacity=".9"/>
+    <text x="330" y="190" text-anchor="middle" class="ttl" fill="#C85A32">傳統模型</text>
+  </g>
+
+  <!-- RIGHT pan: deep learning -->
+  <g class="panR">
+    <path d="M830 62 L780 140 M830 62 L880 140" stroke="#9A968C" stroke-width="2"/>
+    <path d="M762 140 L898 140 Q892 160 830 162 Q768 160 762 140 Z" fill="#2B6CB0" opacity=".9"/>
+    <!-- small neural net on pan -->
+    <g stroke="#2B6CB0" stroke-width="1.4" opacity=".7">
+      <line x1="800" y1="100" x2="830" y2="90"/><line x1="800" y1="100" x2="830" y2="112"/>
+      <line x1="800" y1="124" x2="830" y2="90"/><line x1="800" y1="124" x2="830" y2="112"/>
+      <line x1="830" y1="90" x2="860" y2="112"/><line x1="830" y1="112" x2="860" y2="112"/>
+    </g>
+    <g fill="#2B6CB0"><circle cx="800" cy="100" r="6"/><circle cx="800" cy="124" r="6"/><circle cx="830" cy="90" r="6"/><circle cx="830" cy="112" r="6"/><circle cx="860" cy="112" r="6"/></g>
+    <text x="830" y="190" text-anchor="middle" class="ttl" fill="#2B6CB0">深度學習</text>
+  </g>
+  <!-- left pan icon: gear/formula -->
+  <g class="panL">
+    <text x="330" y="128" text-anchor="middle" font-size="34" font-weight="700" fill="#C85A32" font-family="Georgia, serif">f(x)</text>
+  </g>
+
+  <!-- LEFT: pros / cons chips -->
+  <g>
+    <!-- pros -->
+    <g transform="translate(20,30)">
+      <rect width="200" height="96" rx="14" fill="#EEF7EE" stroke="#4E9A5B" stroke-opacity=".35"/>
+      <circle cx="26" cy="26" r="13" fill="#4E9A5B"/><path d="M19 26 l5 5 l9 -10" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <!-- lightning -->
+      <path d="M58 14 l-8 14 h7 l-4 12 l12 -16 h-7 l5 -10 z" fill="#E0A21A"/>
+      <!-- magnifier -->
+      <circle cx="96" cy="25" r="8" stroke="#4A4740" stroke-width="3" fill="none"/><line x1="102" y1="31" x2="109" y2="38" stroke="#4A4740" stroke-width="3" stroke-linecap="round"/>
+      <!-- box -->
+      <path d="M130 18 l14 -6 l14 6 v16 l-14 6 l-14 -6 z M130 18 l14 6 l14 -6 M144 24 v16" stroke="#4A4740" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+      <text x="100" y="74" text-anchor="middle" class="lbl">快速・可解釋・易部署</text>
+    </g>
+    <!-- cons -->
+    <g transform="translate(20,138)">
+      <rect width="200" height="70" rx="14" fill="#FBEDEA" stroke="#C0392B" stroke-opacity=".3"/>
+      <circle cx="26" cy="35" r="13" fill="#C0392B"/><path d="M20 29 l12 12 M32 29 l-12 12" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+      <!-- fault line -->
+      <path d="M52 50 l14 -10 l-6 -4 l16 -14" stroke="#4A4740" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <text x="132" y="41" text-anchor="middle" class="lbl">難納入斷層</text>
+    </g>
+    <path d="M226 110 Q248 110 262 132" stroke="#B9B4A8" stroke-dasharray="4 4" fill="none"/>
+  </g>
+
+  <!-- RIGHT: pros / cons chips -->
+  <g>
+    <g transform="translate(940,30)">
+      <rect width="200" height="96" rx="14" fill="#EEF7EE" stroke="#4E9A5B" stroke-opacity=".35"/>
+      <circle cx="26" cy="26" r="13" fill="#4E9A5B"/><path d="M19 26 l5 5 l9 -10" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <!-- stacked layers = multi-dim features -->
+      <g stroke="#2B6CB0" stroke-width="2" fill="#EAF4FC">
+        <path d="M70 32 l30 -10 l30 10 l-30 10 z"/>
+        <path d="M70 24 l30 -10 l30 10 l-30 10 z"/>
+        <path d="M70 16 l30 -10 l30 10 l-30 10 z"/>
+      </g>
+      <text x="100" y="74" text-anchor="middle" class="lbl">融合斷層與多維特徵</text>
+    </g>
+    <g transform="translate(940,138)">
+      <rect width="200" height="70" rx="14" fill="#FBEDEA" stroke="#C0392B" stroke-opacity=".3"/>
+      <circle cx="26" cy="35" r="13" fill="#C0392B"/><path d="M20 29 l12 12 M32 29 l-12 12" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+      <!-- few dots -->
+      <g fill="#9A968C"><circle cx="56" cy="30" r="4"/><circle cx="66" cy="42" r="4"/><circle cx="52" cy="46" r="4"/></g>
+      <text x="134" y="41" text-anchor="middle" class="lbl">小樣本易失效</text>
+    </g>
+    <path d="M934 110 Q912 110 898 132" stroke="#B9B4A8" stroke-dasharray="4 4" fill="none"/>
+  </g>
+</svg>
