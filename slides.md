@@ -633,6 +633,8 @@ $$\lambda(t, x, y) = \mu + \sum_{t_i < t} \frac{K e^{\alpha(M_i - M_0)}}{(t - t_
     <p><b>國外 AI 案例與研究流程圖：</b>https://link.springer.com/article/10.1007/s00445-022-01608-x/figures/1</p>
     <p><b>Sierra Negra 變形圖與曲線：</b>https://link.springer.com/article/10.1007/s00445-022-01608-x/figures/5</p>
     <p><b>Comet 火山變形平台：</b>https://comet.nerc.ac.uk/comet-volcano-portal</p>
+    <p><b>觀眾互動 A 區照片（2010 海地地震災民，Fred W. Baker III／U.S. DoD，公有領域）：</b>https://commons.wikimedia.org/wiki/File:Flickr_-_The_U.S._Army_-_Soldiers_set_up_security_and_provide_aid_in_Haiti.jpg</p>
+    <p><b>觀眾互動 B 區照片（2015 尼泊爾地震 Bhaktapur，USAID／U.S. Dept. of State，公有領域）：</b>https://commons.wikimedia.org/wiki/File:Bhaktapur,_Nepal_Earthquake_Destruction_(17311761652).jpg</p>
   </div>
   <div class="qr-badge">
     <img :src="$asset('/qr.svg')" class="w-24 rounded" alt="QR Code" />
