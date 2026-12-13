@@ -641,7 +641,4 @@ $$\lambda(t, x, y) = \mu + \sum_{t_i < t} \frac{K e^{\alpha(M_i - M_0)}}{(t - t_
     <p><b>觀眾互動 A 區照片（2010 海地地震災民，Fred W. Baker III／U.S. DoD，公有領域）：</b>https://commons.wikimedia.org/wiki/File:Flickr_-_The_U.S._Army_-_Soldiers_set_up_security_and_provide_aid_in_Haiti.jpg</p>
     <p><b>觀眾互動 B 區照片（2015 尼泊爾地震 Bhaktapur，USAID／U.S. Dept. of State，公有領域）：</b>https://commons.wikimedia.org/wiki/File:Bhaktapur,_Nepal_Earthquake_Destruction_(17311761652).jpg</p>
   </div>
-  <div class="qr-badge">
-    <img :src="$asset('/qr.svg')" class="w-24 rounded" alt="QR Code" />
-  </div>
 </div>
