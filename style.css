@@ -172,3 +172,10 @@
 .toc-main{margin-top:26px;gap:36px!important}.toc-main>div{--acc:#C85A32;--soft:#FFF4ED;min-height:0!important;padding:0!important;border-radius:22px;background:#fff;border:1px solid rgba(26,26,26,.07);box-shadow:0 16px 40px rgba(26,26,26,.06);overflow:hidden}.toc-main>.toc-volcano{--acc:#2B6CB0;--soft:#EAF4FC}
 .toc-main .toc-head{display:flex;align-items:center;gap:16px;padding:20px 30px;background:var(--soft);border-bottom:4px solid var(--acc)}.toc-main .toc-head span{padding:4px 12px;border-radius:999px;background:var(--acc);color:#fff;font-size:15px!important;font-weight:800;letter-spacing:.08em}.toc-main .toc-head h3{margin:0!important;color:var(--acc);font-size:34px!important}
 .toc-main ol{list-style:none;counter-reset:toc;padding:14px 30px 20px!important;margin:0}.toc-main li{counter-increment:toc;display:flex;align-items:center;gap:16px;padding:11px 0!important;border-bottom:1px dashed rgba(107,104,96,.18)!important;font-size:24px!important;font-weight:700!important;color:#1A1A1A}.toc-main li:last-child{border-bottom:0!important}.toc-main li::before{content:counter(toc);flex:none;display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:var(--acc);color:#fff;font-size:19px;font-weight:800}
+/* 實際例子：Pavlof */
+.case-lead{margin-top:10px;font-size:22px;line-height:1.6;color:#3a3a3a}
+.case-pavlof{margin-top:22px!important;gap:32px!important}
+.case-pavlof h3{font-size:27px!important;margin-bottom:14px!important}
+.case-pavlof p{font-size:22px!important;line-height:1.65!important;margin:10px 0!important}
+.case-pavlof .contrast-block{border-left:5px solid var(--blue)!important;background:#F4F9FF!important}
+.case-takeaway{margin-top:24px;padding:16px 24px;border-radius:14px;background:rgba(43,108,176,.08);font-size:23px;line-height:1.6;color:#2b2b2b}

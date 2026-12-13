@@ -353,12 +353,12 @@ $$\lambda(t, x, y) = \mu + \sum_{t_i < t} \frac{K e^{\alpha(M_i - M_0)}}{(t - t_
 ---
 
 <div class="mindmap-page volcano-mindmap">
-  <img :src="$asset('/py_project_pic/火山觀測方法心智圖 (5).png')" alt="火山心智圖" />
+  <img :src="$asset('/py_project_pic/火山觀測方法心智圖 (6).png')" alt="火山心智圖" />
 </div>
 
 ---
 
-<MindmapFocus src="/py_project_pic/火山觀測方法心智圖 (5).png" :x="83.5" :y="46.5" :w="17" :h="14" :scale="2.0" accent="#2B6CB0" />
+<MindmapFocus src="/py_project_pic/火山觀測方法心智圖 (6).png" :x="83.5" :y="46.5" :w="17" :h="14" :scale="2.0" accent="#2B6CB0" />
 
 ---
 
@@ -368,7 +368,7 @@ $$\lambda(t, x, y) = \mu + \sum_{t_i < t} \frac{K e^{\alpha(M_i - M_0)}}{(t - t_
 
 ---
 
-<MindmapFocus src="/py_project_pic/火山觀測方法心智圖 (5).png" :x="21" :y="26" :w="33" :h="15" :scale="1.75" accent="#2B6CB0" />
+<MindmapFocus src="/py_project_pic/火山觀測方法心智圖 (6).png" :x="21" :y="26" :w="33" :h="15" :scale="1.75" accent="#2B6CB0" />
 
 ---
 
@@ -394,7 +394,7 @@ $$\lambda(t, x, y) = \mu + \sum_{t_i < t} \frac{K e^{\alpha(M_i - M_0)}}{(t - t_
 
 ---
 
-<MindmapFocus src="/py_project_pic/火山觀測方法心智圖 (5).png" :x="11.5" :y="48" :w="18" :h="12" :scale="2.1" accent="#2B6CB0" />
+<MindmapFocus src="/py_project_pic/火山觀測方法心智圖 (6).png" :x="11.5" :y="48" :w="18" :h="12" :scale="2.1" accent="#2B6CB0" />
 
 ---
 
@@ -439,7 +439,7 @@ $$\lambda(t, x, y) = \mu + \sum_{t_i < t} \frac{K e^{\alpha(M_i - M_0)}}{(t - t_
 
 ---
 
-<MindmapFocus src="/py_project_pic/火山觀測方法心智圖 (5).png" :x="11.5" :y="61.5" :w="18" :h="12" :scale="2.1" accent="#2B6CB0" />
+<MindmapFocus src="/py_project_pic/火山觀測方法心智圖 (6).png" :x="11.5" :y="61.5" :w="18" :h="12" :scale="2.1" accent="#2B6CB0" />
 
 ---
 
@@ -554,7 +554,7 @@ $$\lambda(t, x, y) = \mu + \sum_{t_i < t} \frac{K e^{\alpha(M_i - M_0)}}{(t - t_
 
 ---
 
-<MindmapFocus src="/py_project_pic/火山觀測方法心智圖 (5).png" :x="80.5" :y="19" :w="21" :h="14" :scale="1.95" accent="#2B6CB0" />
+<MindmapFocus src="/py_project_pic/火山觀測方法心智圖 (6).png" :x="80.5" :y="19" :w="21" :h="14" :scale="1.95" accent="#2B6CB0" />
 
 ---
 
@@ -579,7 +579,33 @@ $$\lambda(t, x, y) = \mu + \sum_{t_i < t} \frac{K e^{\alpha(M_i - M_0)}}{(t - t_
 
 ---
 
-<MindmapFocus src="/py_project_pic/火山觀測方法心智圖 (5).png" :x="81" :y="76" :w="20" :h="15" :scale="1.95" accent="#2B6CB0" />
+<MindmapFocus src="/py_project_pic/火山觀測方法心智圖 (6).png" :x="26.5" :y="75.5" :w="22" :h="15" :scale="1.95" accent="#2B6CB0" />
+
+---
+
+## 實際例子：阿拉斯加 Pavlof 火山
+
+<div class="case-lead">2021 年 8 月 – 2022 年 12 月，噴發長達 <b>493 天</b>；傳統做法靠值班人員每 12 小時人工看一次頻譜圖，負擔大、易看漏。</div>
+
+<div class="two-col volcano-two case-pavlof">
+  <div>
+    <h3>互補一：地震＋次聲波，過濾誤報</h3>
+    <p v-click>只看地震波：長週期地震群容易被誤判成爆發。</p>
+    <p v-click>只看次聲波：容易被強風雜訊干擾。</p>
+    <p v-click>兩者分類結果<b>聯網投票</b>，再對照傳統 RTM 爆發目錄 → 濾掉誤報，還原真實爆發時間軸。</p>
+  </div>
+  <div class="contrast-block">
+    <h3>互補二：補上衛星與攝影機的盲區</h3>
+    <p v-click>2022/5/28 地震波只見持續寬頻震顫 → 衛星熱影像證實是<b>熔岩溢流</b>。</p>
+    <p v-click>雲層遮蔽、攝影機每 30 分鐘才一張 → VOISS-Net 以<b>分鐘級</b>抓出短暫爆發。</p>
+  </div>
+</div>
+
+<div v-click class="case-takeaway">AI 不單獨下判斷，而是和其他觀測<span v-mark="{ type: 'highlight', color: '#facc1559' }">互相補位</span>，看出火山在「溢流」與「爆發」之間切換。</div>
+
+---
+
+<MindmapFocus src="/py_project_pic/火山觀測方法心智圖 (6).png" :x="81" :y="76" :w="20" :h="15" :scale="1.95" accent="#2B6CB0" />
 
 ---
 
