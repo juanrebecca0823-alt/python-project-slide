@@ -160,3 +160,4 @@
 .metric-source{position:absolute;left:56px;right:56px;bottom:18px;font-size:13px!important;color:#6B6860}
 .metric-table img{height:auto!important;max-height:none!important;margin-bottom:0!important;object-fit:fill!important}.metric-legend{margin-top:28px!important}.metric-legend span{font-size:18px!important}
 .references-wrap{padding-right:0!important}
+.ai-statement{margin-top:14px;padding:12px 20px;border-radius:14px;background:#F6F1E8;border-left:5px solid var(--terra,#C85A32);font-size:15px!important;line-height:1.6!important;color:#2B2B2B}.ai-statement b{color:#C85A32}

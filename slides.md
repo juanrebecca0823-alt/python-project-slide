@@ -586,6 +586,32 @@ $$\lambda(t, x, y) = \mu + \sum_{t_i < t} \frac{K e^{\alpha(M_i - M_0)}}{(t - t_
 
 ---
 
+## 參考文獻與資料來源
+
+<div class="references-wrap">
+  <div class="references final-references">
+    <p><b>七類訊號照片：</b>https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2024JB029194</p>
+    <p><b>scikit-learn：</b>https://scikit-learn.org/stable/modules/model_evaluation.html</p>
+    <p><b>ObsPy：</b>https://docs.obspy.org/waveform_collection</p>
+    <p><b>UAF GeoTools：</b>https://github.com/uafgeotools/waveform_collection</p>
+    <p><b>公開地震資料庫 EarthScope Consortium：</b>EarthScope, formerly IRIS</p>
+    <p><b>ETAS 模型：</b>https://github.com/</p>
+    <p><b>台灣地震數據：</b>https://geologycloud.tw/api/v1/zh-tw/ActiveFault</p>
+    <p><b>VOISS-Net：</b>https://github.com/avoalaska/voiss-net</p>
+    <p><b>VOISS-Net 論文：</b>https://avo.alaska.edu/pdfs/cit16027.pdf</p>
+    <p><b>火山原理：</b>https://tvo.ncree.niar.org.tw/knowledge/previous/volcanicbelt</p>
+    <p><b>次聲波原理：</b>https://tvo.ncree.niar.org.tw/decrypt/watch/infrasonic</p>
+    <p><b>國外 AI 案例與研究流程圖：</b>https://link.springer.com/article/10.1007/s00445-022-01608-x/figures/1</p>
+    <p><b>Sierra Negra 變形圖與曲線：</b>https://link.springer.com/article/10.1007/s00445-022-01608-x/figures/5</p>
+    <p><b>Comet 火山變形平台：</b>https://comet.nerc.ac.uk/comet-volcano-portal</p>
+    <p><b>觀眾互動 A 區照片（2010 海地地震災民，Fred W. Baker III／U.S. DoD，公有領域）：</b>https://commons.wikimedia.org/wiki/File:Flickr_-_The_U.S._Army_-_Soldiers_set_up_security_and_provide_aid_in_Haiti.jpg</p>
+    <p><b>觀眾互動 B 區照片（2015 尼泊爾地震 Bhaktapur，USAID／U.S. Dept. of State，公有領域）：</b>https://commons.wikimedia.org/wiki/File:Bhaktapur,_Nepal_Earthquake_Destruction_(17311761652).jpg</p>
+  </div>
+  <div class="ai-statement"><b>AI 使用聲明：</b>本簡報之研究主題、架構大綱與內容論述，均由本組成員自行構思與撰寫；生成式 AI 工具僅用於輔助投影片建置、版面設計與部分示意插圖之生成。</div>
+</div>
+
+---
+
 ## 觀眾互動問題
 
 <div class="rescue-question">救援資源有限時，AI 準確率是否足以決策？</div>
@@ -617,28 +643,3 @@ $$\lambda(t, x, y) = \mu + \sum_{t_i < t} \frac{K e^{\alpha(M_i - M_0)}}{(t - t_
 <div class="rescue-caption">救援資源有限：機率以外，還要看人數與專家判斷</div>
 
 <Credit>Photos: A — Fred W. Baker III, U.S. DoD (Public domain); B — USAID / U.S. Dept. of State (Public domain), via Wikimedia Commons</Credit>
-
----
-
-## 參考文獻與資料來源
-
-<div class="references-wrap">
-  <div class="references final-references">
-    <p><b>七類訊號照片：</b>https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2024JB029194</p>
-    <p><b>scikit-learn：</b>https://scikit-learn.org/stable/modules/model_evaluation.html</p>
-    <p><b>ObsPy：</b>https://docs.obspy.org/waveform_collection</p>
-    <p><b>UAF GeoTools：</b>https://github.com/uafgeotools/waveform_collection</p>
-    <p><b>公開地震資料庫 EarthScope Consortium：</b>EarthScope, formerly IRIS</p>
-    <p><b>ETAS 模型：</b>https://github.com/</p>
-    <p><b>台灣地震數據：</b>https://geologycloud.tw/api/v1/zh-tw/ActiveFault</p>
-    <p><b>VOISS-Net：</b>https://github.com/avoalaska/voiss-net</p>
-    <p><b>VOISS-Net 論文：</b>https://avo.alaska.edu/pdfs/cit16027.pdf</p>
-    <p><b>火山原理：</b>https://tvo.ncree.niar.org.tw/knowledge/previous/volcanicbelt</p>
-    <p><b>次聲波原理：</b>https://tvo.ncree.niar.org.tw/decrypt/watch/infrasonic</p>
-    <p><b>國外 AI 案例與研究流程圖：</b>https://link.springer.com/article/10.1007/s00445-022-01608-x/figures/1</p>
-    <p><b>Sierra Negra 變形圖與曲線：</b>https://link.springer.com/article/10.1007/s00445-022-01608-x/figures/5</p>
-    <p><b>Comet 火山變形平台：</b>https://comet.nerc.ac.uk/comet-volcano-portal</p>
-    <p><b>觀眾互動 A 區照片（2010 海地地震災民，Fred W. Baker III／U.S. DoD，公有領域）：</b>https://commons.wikimedia.org/wiki/File:Flickr_-_The_U.S._Army_-_Soldiers_set_up_security_and_provide_aid_in_Haiti.jpg</p>
-    <p><b>觀眾互動 B 區照片（2015 尼泊爾地震 Bhaktapur，USAID／U.S. Dept. of State，公有領域）：</b>https://commons.wikimedia.org/wiki/File:Bhaktapur,_Nepal_Earthquake_Destruction_(17311761652).jpg</p>
-  </div>
-</div>
