@@ -46,26 +46,26 @@ css: unocss
 
 ## 報告目錄
 
-<div class="toc-grid">
+<div class="toc-grid toc-main">
   <div class="toc-earth">
-    <h3>地震篇</h3>
+    <div class="toc-head"><span>PART 1</span><h3>地震篇</h3></div>
     <ol>
-      <li><b>地震原理</b></li>
-      <li><b>預警 v.s. 預測</b></li>
-      <li><b>機率性預測與案例</b></li>
-      <li><b>傳統模型與公式</b></li>
-      <li><b>ETAS／CL-ETAS 操作</b></li>
-      <li><b>pyCSEP 模型檢定</b></li>
+      <li>地震原理</li>
+      <li>預警 v.s. 預測</li>
+      <li>機率性預測與案例</li>
+      <li>傳統模型與公式</li>
+      <li>ETAS／CL-ETAS 操作</li>
+      <li>pyCSEP 模型檢定</li>
     </ol>
   </div>
   <div class="toc-volcano">
-    <h3>火山篇</h3>
+    <div class="toc-head"><span>PART 2</span><h3>火山篇</h3></div>
     <ol>
-      <li><b>一、火山原理</b></li>
-      <li><b>二、傳統模型 v.s. 深度學習模型</b></li>
-      <li><b>三、致命盲區＋改良</b></li>
-      <li><b>四、優缺點</b></li>
-      <li><b>五、心得</b></li>
+      <li>火山原理</li>
+      <li>傳統模型 v.s. 深度學習模型</li>
+      <li>致命盲區＋改良</li>
+      <li>優缺點</li>
+      <li>心得</li>
     </ol>
   </div>
 </div>
