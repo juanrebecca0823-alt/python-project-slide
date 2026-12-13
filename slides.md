@@ -583,15 +583,35 @@ $$\lambda(t, x, y) = \mu + \sum_{t_i < t} \frac{K e^{\alpha(M_i - M_0)}}{(t - t_
 
 ## 觀眾互動問題
 
-<div class="rescue-page-wrap">
-  <div class="rescue-compare">
-    <img class="rescue-diagram" :src="$asset('/diagrams/rescue-decision.svg')" alt="A、B 區救援決策插圖" />
-    <Pic src="/photos/rescue-hualien.jpg" motion="kenburns" class="h-96" />
+<div class="rescue-question">救援資源有限時，AI 準確率是否足以決策？</div>
+
+<div class="rescue-ab">
+  <div class="rescue-card rescue-a">
+    <img :src="$asset('/photos/rescue-a-crowd.jpg')" alt="A 區：大批受困民眾" />
+    <div class="rescue-label">
+      <div class="rescue-num">100人</div>
+      <div class="rescue-name">A 區受困</div>
+      <div class="rescue-desc">基地高風險、救援需求高</div>
+    </div>
   </div>
-  <div class="big-question"><b>問題放大：</b>救援資源有限時，AI 準確率是否足以決策？</div>
+  <div class="rescue-heli">
+    <img :src="$asset('/diagrams/rescue-helicopter.svg')" alt="救援直升機插圖" />
+    <div>直升機救災</div>
+    <div class="rescue-arrows"><span>◀</span><b>?</b><span>▶</span></div>
+  </div>
+  <div class="rescue-card rescue-b">
+    <img :src="$asset('/photos/rescue-b-few.jpg')" alt="B 區：少數受困民眾" />
+    <div class="rescue-label">
+      <div class="rescue-num">5人</div>
+      <div class="rescue-name">B 區受困</div>
+      <div class="rescue-desc">AI 預測機率較高</div>
+    </div>
+  </div>
 </div>
 
-<Credit>2024 Hualien earthquake rescue · Photo: Office of the President (Shufu Liu), CC BY 2.0, via Wikimedia Commons</Credit>
+<div class="rescue-caption">救援資源有限：機率以外，還要看人數與專家判斷</div>
+
+<Credit>Photos: A — Fred W. Baker III, U.S. DoD (Public domain); B — USAID / U.S. Dept. of State (Public domain), via Wikimedia Commons</Credit>
 
 ---
 
