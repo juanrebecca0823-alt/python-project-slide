@@ -295,7 +295,7 @@ $$\lambda(t, x, y) = \mu + \sum_{t_i < t} \frac{K e^{\alpha(M_i - M_0)}}{(t - t_
 
 ---
 
-## 模型對決：傳統模型 vs. CL-ETAS
+## 震是要對決：傳統模型 vs. CL-ETAS
 
 <div class="duel-page">
   <div class="duel-figure">
