@@ -11,9 +11,11 @@ const props = withDefaults(defineProps<{
   h: number
   scale?: number
   accent?: string
+  hold?: number
 }>(), {
   scale: 1.85,
   accent: '#C85A32',
+  hold: 1500, // ms the whole mind map stays on screen before zooming in
 })
 
 const { play } = useMotion()
@@ -29,7 +31,7 @@ function trigger() {
   focused.value = false
   timer = setTimeout(() => {
     focused.value = true
-  }, 320)
+  }, props.hold)
 }
 
 onMounted(trigger)
