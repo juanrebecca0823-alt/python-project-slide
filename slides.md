@@ -423,7 +423,7 @@ $$\lambda(t, x, y) = \mu + \sum_{t_i < t} \frac{K e^{\alpha(M_i - M_0)}}{(t - t_
 
 ## 傅立葉轉時頻圖
 
-<div class="fourier-grid">
+<div class="fourier-grid fourier-wide">
   <div>
     <h3>第一步：傅立葉轉換</h3>
     <p v-click>把震動波形分解成不同頻率成分。</p>
@@ -432,8 +432,10 @@ $$\lambda(t, x, y) = \mu + \sum_{t_i < t} \frac{K e^{\alpha(M_i - M_0)}}{(t - t_
     <h3>第二步：轉成時頻圖</h3>
     <p v-click>把頻率、時間與能量一起呈現。</p>
   </div>
-  <img :src="$asset('/py_project_pic/七類訊號-seismic.png')" alt="地震訊號（Seismic Classes）時頻圖" />
+  <img :src="$asset('/py_project_pic/七類訊號-fee2025.png')" alt="七類火山地震訊號時頻圖" />
 </div>
+
+<Credit class="credit-left fig-source">圖片來源：Fee et al. (2025), <i>A generalized deep learning model to detect and classify volcano seismicity</i>, Volcanica 8(1): 305–323, Figure 2（CC BY 4.0）</Credit>
 
 ---
 
@@ -477,8 +479,10 @@ $$\lambda(t, x, y) = \mu + \sum_{t_i < t} \frac{K e^{\alpha(M_i - M_0)}}{(t - t_
 ## 七類訊號照片
 
 <div class="image-xl volcano-image">
-  <img :src="$asset('/py_project_pic/七類訊號.png')" alt="七類訊號照片" />
+  <img :src="$asset('/py_project_pic/七類訊號-fee2025.png')" alt="七類火山地震訊號時頻圖" />
 </div>
+
+<Credit class="credit-left fig-source">圖片來源：Fee et al. (2025), <i>A generalized deep learning model to detect and classify volcano seismicity</i>, Volcanica 8(1): 305–323, Figure 2（CC BY 4.0）</Credit>
 
 
 ---
@@ -588,7 +592,8 @@ $$\lambda(t, x, y) = \mu + \sum_{t_i < t} \frac{K e^{\alpha(M_i - M_0)}}{(t - t_
 
 <div class="references-wrap">
   <div class="references final-references">
-    <p><b>七類訊號照片（第 38 頁原圖；第 34 頁為裁切版，只保留 Seismic Classes 時頻圖，Tan et al., 2024, JGR: Solid Earth）：</b>https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2024JB029194</p>
+    <p><b>七類訊號時頻圖（第 34、38 頁；Fee et al., 2025, Volcanica 8(1): 305–323, Figure 2，CC BY 4.0）：</b>https://doi.org/10.30909/vol/rjss1878</p>
+    <p><b>七類訊號圖（第 41 頁，含地震與次聲波時頻圖；Tan et al., 2024, JGR: Solid Earth）：</b>https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2024JB029194</p>
     <p><b>scikit-learn：</b>https://scikit-learn.org/stable/modules/model_evaluation.html</p>
     <p><b>ObsPy：</b>https://docs.obspy.org/waveform_collection</p>
     <p><b>UAF GeoTools：</b>https://github.com/uafgeotools/waveform_collection</p>
