@@ -526,7 +526,11 @@ $$\lambda(t, x, y) = \mu + \sum_{t_i < t} \frac{K e^{\alpha(M_i - M_0)}}{(t - t_
 ## 七類訊號圖
 
 <div class="image-xl volcano-image">
-  <img :src="$asset('/py_project_pic/七類訊號.png')" alt="七類訊號圖" />
+  <div class="sig-figure">
+    <img :src="$asset('/py_project_pic/七類訊號.png')" alt="七類訊號圖" />
+    <svg v-click class="draw-ring" viewBox="0 0 1100 524"><rect x="491" y="12" width="95" height="506" rx="40" pathLength="100" transform="rotate(-0.6 538.5 265)" /></svg>
+    <svg v-click class="draw-ring" viewBox="0 0 1100 524"><rect x="12" y="12" width="128" height="506" rx="40" pathLength="100" transform="rotate(-0.6 76.0 265)" /></svg>
+  </div>
 </div>
 
 
