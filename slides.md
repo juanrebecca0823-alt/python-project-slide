@@ -508,7 +508,11 @@ $$\lambda(t, x, y) = \mu + \sum_{t_i < t} \frac{K e^{\alpha(M_i - M_0)}}{(t - t_
 ## 混淆矩陣：右側檢視
 
 <div class="confusion-right">
-  <img :src="$asset('/py_project_pic/VOISS-net混淆矩陣.png')" alt="VOISS-Net 混淆矩陣右側" />
+  <div class="cm-figure">
+    <img :src="$asset('/py_project_pic/VOISS-net混淆矩陣.png')" alt="VOISS-Net 混淆矩陣右側" />
+    <span class="cm-ring" style="left:21.05%;top:59.65%"></span>
+    <span class="cm-ring" style="left:58.33%;top:59.65%"></span>
+  </div>
   <div>
     <h3>主要盲點</h3>
     <p v-click>Explosion 約 12.4% 被誤判成 Broadband Tremor。</p>
