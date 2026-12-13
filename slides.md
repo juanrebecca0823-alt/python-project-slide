@@ -65,6 +65,7 @@ css: unocss
       <li>傳統模型 v.s. 深度學習模型</li>
       <li>致命盲區＋改良</li>
       <li>優缺點</li>
+      <li>實際例子</li>
       <li>心得</li>
     </ol>
   </div>
