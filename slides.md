@@ -251,7 +251,7 @@ $$\lambda(t, x, y) = \mu + \sum_{t_i < t} \frac{K e^{\alpha(M_i - M_0)}}{(t - t_
 
 ## CL-ETAS AI 操作步驟
 
-<Stagger class="ai-steps">
+<div class="ai-steps ai-steps-static">
   <div><b>階段 1/7</b><span>開始抓取 USGS 地震資料</span></div>
   <div><b>階段 2/7</b><span>開始傳統 ETAS 擬合</span></div>
   <div><b>階段 3/7</b><span>開始傳統 ETAS 200 組模擬</span></div>
@@ -259,10 +259,7 @@ $$\lambda(t, x, y) = \mu + \sum_{t_i < t} \frac{K e^{\alpha(M_i - M_0)}}{(t - t_
   <div><b>階段 5/7</b><span>開始 4 通道 CL-ETAS PyTorch 訓練</span></div>
   <div><b>階段 6/7</b><span>開始雙模型 pyCSEP N/S/M 評估</span></div>
   <div><b>階段 7/7</b><span>匯出 CSV、Excel 報表與比較圖</span></div>
-  <Pic src="/photos/921a.jpg" motion="kenburns" class="h-full w-full min-h-[195px]" />
-</Stagger>
-
-<Credit>921 Earthquake Museum of Taiwan</Credit>
+</div>
 
 
 ---
