@@ -446,8 +446,11 @@ $$\lambda(t, x, y) = \mu + \sum_{t_i < t} \frac{K e^{\alpha(M_i - M_0)}}{(t - t_
 ## VOISS-Net 混淆矩陣
 
 <div class="confusion-page volcano-image">
-  <img :src="$asset('/py_project_pic/VOISS-net混淆矩陣.png')" alt="VOISS-Net 混淆矩陣" />
-  <div class="red-circle"><CountUp>75.41%</CountUp></div>
+  <div class="cm-wrap">
+    <img :src="$asset('/py_project_pic/VOISS-net混淆矩陣.png')" alt="VOISS-Net 混淆矩陣" />
+    <svg class="cm-ring" viewBox="0 0 100 100"><ellipse cx="50" cy="50" rx="44" ry="40" pathLength="100" /></svg>
+    <div class="cm-tag"><CountUp>75.41%</CountUp></div>
+  </div>
   <p>紅圈標示 Explosion 的正確率約 75.41%</p>
 </div>
 
@@ -470,8 +473,6 @@ $$\lambda(t, x, y) = \mu + \sum_{t_i < t} \frac{K e^{\alpha(M_i - M_0)}}{(t - t_
     </tbody>
   </table>
 </Stagger>
-
-<p class="slide-note">這一頁用來說明 VOISS-Net 要辨識的訊號類別。</p>
 
 ---
 
