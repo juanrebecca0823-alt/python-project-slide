@@ -120,3 +120,4 @@
 .volcano-toc-grid li{padding:8px 0;border-bottom:1px solid rgba(107,104,96,.1);font-size:26px!important;font-weight:600!important}
 .volcano-toc-grid li:last-child{border-bottom:0}
 .pros-cons-pic{height:225px!important;width:100%!important;margin-top:18px!important}
+.team-table{width:78%;margin:48px auto 0;animation:fade-rise .52s ease-out both}.team-table table{width:100%;border-collapse:separate;border-spacing:0;border:1px solid #D8D3C7;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 16px 38px rgba(43,43,43,.06)}.team-table th{background:#F3E7D7!important;color:#1A1A1A!important;font-weight:800}.team-table th,.team-table td{padding:22px 28px!important;font-size:28px!important;text-align:center;border-bottom:1px solid #E4E1DA!important}.team-table tr:last-child td{border-bottom:0!important}.team-table td:last-child{color:var(--terra,#C85A32);font-weight:800}
