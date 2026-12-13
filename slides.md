@@ -298,11 +298,13 @@ $$\lambda(t, x, y) = \mu + \sum_{t_i < t} \frac{K e^{\alpha(M_i - M_0)}}{(t - t_
 ## 模型對決：傳統模型 vs. CL-ETAS
 
 <div class="duel-page">
-  <img :src="$asset('/py_project_pic/傳統模型對決.png')" alt="傳統模型對決表格" />
+  <div class="duel-figure">
+    <img :src="$asset('/py_project_pic/傳統模型對決.png')" alt="傳統模型對決表格" />
+    <span class="hl-ring hl-yellow" style="top:14.6%"></span>
+    <span class="hl-ring hl-yellow" style="top:28.8%"></span>
+    <span class="hl-ring hl-blue" style="top:85.8%"></span>
+  </div>
   <p><b>補充：</b>N-test（數量）、S-test（空間）與 M-test（規模）</p>
-  <span class="yellow-marker">(0.5250, 0.4750)</span>
-  <span class="yellow-marker">(0.0050, 0.9950)</span>
-  <span class="blue-marker">(0.2850, 0.7150)</span>
 </div>
 
 ---
