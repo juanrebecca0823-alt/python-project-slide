@@ -487,14 +487,18 @@ $$\lambda(t, x, y) = \mu + \sum_{t_i < t} \frac{K e^{\alpha(M_i - M_0)}}{(t - t_
 
 ## VOISS-Net 火山評估
 
-<div class="voiss-eval">
-  <img :src="$asset('/py_project_pic/voiss-net火山評估.png')" alt="VOISS-Net 火山評估圖" />
-  <div>
-    <h3>分類能力</h3>
-    <p v-click>模型可快速篩選大量時頻圖。</p>
-    <p v-click>mAP 衡量訊號辨識能力，不等於噴發率。</p>
-  </div>
+<div class="metric-table">
+  <img :src="$asset('/py_project_pic/voiss-net火山評估.png')" alt="VOISS-Net 火山評估表" />
 </div>
+
+<div class="metric-legend">
+  <div v-click><b>Precision</b><i>精確率</i><span>模型判定為某類的訊號中，真的屬於該類的比例</span><code>TP ÷ (TP + FP)</code></div>
+  <div v-click><b>Recall</b><i>召回率</i><span>某類真實訊號中，被模型成功找出來的比例</span><code>TP ÷ (TP + FN)</code></div>
+  <div v-click><b>F1-Score</b><i>F1 分數</i><span>Precision 與 Recall 的調和平均，兼顧兩者</span><code>2PR ÷ (P + R)</code></div>
+  <div v-click><b>Support</b><i>樣本數</i><span>該類別在測試資料中的實際筆數（各 728 筆）</span></div>
+</div>
+
+<div class="metric-source">評分方法來源：scikit-learn（模型評分、F1-score、混淆矩陣）官方文件 https://scikit-learn.org/stable/modules/model_evaluation.html</div>
 
 
 ---
